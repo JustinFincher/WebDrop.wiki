@@ -1,5 +1,5 @@
 Method 1 :   
-Download Release [here]()  
+Download Release [here](https://github.com/JustinFincher/WebDrop/releases/)  
 
 Method 2 :   
 1. Clone the project.  

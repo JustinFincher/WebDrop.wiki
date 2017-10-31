@@ -6,5 +6,5 @@ Method 2 :
 2. On project/ChromeShare folder, run `pod install`  
 3. Open `ChromeShare.xcworkspace` and run.  
 
-Method 3 :
+Method 3 :  
 Buy one for yourself, least recommended. [Mac App Store](https://itunes.apple.com/us/app/webdrop-share-any-browser/id1125673012?l=zh&ls=1&mt=12)

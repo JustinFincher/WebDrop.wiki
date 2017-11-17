@@ -7,4 +7,4 @@ Method 2 :
 3. Open `ChromeShare.xcworkspace` and run.  
 
 Method 3 :  
-Buy one for yourself, least recommended. [Mac App Store](https://itunes.apple.com/us/app/webdrop-share-any-browser/id1125673012?l=zh&ls=1&mt=12)
+Buy one for yourself, least recommended. [Mac App Store](https://itunes.apple.com/cn/app/webdrop-%E5%88%86%E4%BA%AB%E6%82%A8%E7%9A%84%E4%BB%BB%E6%84%8F%E7%BD%91%E9%A1%B5/id1125673012?mt=12)
